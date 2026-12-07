@@ -5,7 +5,7 @@ from cryptography.hazmat.primitives import hashes, serialization
 
 # الاستخدام: python sender.py 192.168.1.20
 HOST = sys.argv[1] if len(sys.argv) > 1 else input("Receiver IP: ")
-PORT = 5000
+PORT = 5050
 
 
 def oaep():
